@@ -2,4 +2,6 @@ oiee
 
 agr vamos pra branch!
 
+aqui vai ter conflito main
+
 agr vem conflito na dev scrr
